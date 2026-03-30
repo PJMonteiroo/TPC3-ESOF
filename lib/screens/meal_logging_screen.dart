@@ -39,12 +39,6 @@ class _MealLoggingScreenState extends State<MealLoggingScreen> {
         ),
       ),
     );
-
-    Future<void>.delayed(const Duration(milliseconds: 500), () {
-      if (mounted) {
-        Navigator.of(context).pop();
-      }
-    });
   }
 
   @override
